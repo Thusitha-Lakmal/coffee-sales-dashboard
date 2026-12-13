@@ -1,7 +1,7 @@
 # Coffee Sales Dashboard
 
 An interactive Excel dashboard analyzing coffee sales from 2019 to 2022.
-![Coffee Sales Dashboard](Coffee%20Sales%20Dashboard.PNG)
+
 ## Questions answered
 - How do sales of each coffee type change over time?
 - Which countries generate the most sales?
