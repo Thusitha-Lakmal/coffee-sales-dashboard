@@ -1,6 +1,7 @@
 # Coffee Sales Dashboard
 
 An interactive Excel dashboard analyzing coffee sales from 2019 to 2022.
+
 <img width="1036" height="636" alt="coffee sales dashboard" src="https://github.com/user-attachments/assets/ea038c7b-1261-4862-8667-a5516c602c82" />
 
 
